@@ -13,10 +13,20 @@
 
 即使用能力相对有限的量化模型，也能还原多人站位和前后关系。细节仍会有偏差，例如第一组左下角的「90%」变成了「50%」，第二组的围栏倾斜角度也有变化。
 
-| 左 · 生成图 | 右 · 原图 |
-| :---: | :---: |
-| ![五人自拍生成图](examples/generated.png) | ![五人自拍原图](examples/reference.png) |
-| ![四人合影生成图](examples/generated2.png) | ![四人合影原图](examples/reference2.png) |
+<table>
+  <tr>
+    <th width="50%">生成图</th>
+    <th width="50%">原图</th>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="examples/generated.png" width="400" alt="五人自拍生成图"></td>
+    <td width="50%" valign="top"><img src="examples/reference.png" width="400" alt="五人自拍原图"></td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="examples/generated2.png" width="400" alt="四人合影生成图"></td>
+    <td width="50%" valign="top"><img src="examples/reference2.png" width="400" alt="四人合影原图"></td>
+  </tr>
+</table>
 
 <details>
 <summary>查看 AI Agent 反推第一组图片的过程与模型版本</summary>
