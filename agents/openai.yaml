@@ -1,0 +1,4 @@
+interface:
+  display_name: "MOSS Layout 精准反推"
+  short_description: "从参考图提取构图、文字和元素边界，输出可直接使用的 MOSS Layout JSON"
+  default_prompt: "用 $moss-layout-reverse 从这张参考图反推 MOSS Layout JSON。"
