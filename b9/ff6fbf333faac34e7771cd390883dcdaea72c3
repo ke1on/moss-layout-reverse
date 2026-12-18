@@ -1,0 +1,19 @@
+README.md
+  s_fc67199db296e1::t_aad66e08e097b0 16-29
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "b9ff6fbf333faac34e7771cd390883dcdaea72c3",
+  "prompts": {},
+  "sessions": {
+    "s_fc67199db296e1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28a49-4de1-7060-9d5c-69dc9a517690",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ke1on <2945360136@qq.com>"
+    }
+  }
+}
