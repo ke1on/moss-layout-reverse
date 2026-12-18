@@ -1,0 +1,31 @@
+SKILL.md
+  s_41354a29760fea::t_9bd259ebe2fbf0 1-90
+agents/openai.yaml
+  s_edcc00197c37ed::t_f016aa1fea48c5 1-4
+scripts/compile_layout.py
+  s_41354a29760fea::t_b7f76464ad5838 1-75
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "1438d0774ca6f5b4e5e4eda51091b4a76340676f",
+  "prompts": {},
+  "sessions": {
+    "s_41354a29760fea": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26f3d-c5c9-7bf1-bbd7-c8086c35f644",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ke1on <2945360136@qq.com>"
+    },
+    "s_edcc00197c37ed": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a26a74-31f9-7fa2-bad8-eb30d8baf3aa",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ke1on <2945360136@qq.com>"
+    }
+  }
+}
