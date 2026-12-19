@@ -9,7 +9,7 @@
 
 ## 效果对比
 
-示例的 Layout 提示词由 **Qwen4 Q6 量化版**（`Qwen4-35B-A3B-Uncensored-AD-Q6_K`）编写，出图时使用了**风格 LoRA**。
+前两组示例的 Layout 提示词由 **Qwen4 Q6 量化版**（`Qwen4-35B-A3B-Uncensored-AD-Q6_K`）编写，出图时使用了**风格 LoRA**。
 
 即使用能力相对有限的量化模型，也能还原多人站位和前后关系。细节仍会有偏差，例如第一组左下角的「90%」变成了「50%」，第二组的围栏倾斜角度也有变化。
 
@@ -25,6 +25,13 @@
   <tr>
     <td width="50%" valign="top"><img src="examples/generated2.png" width="400" alt="四人合影生成图"></td>
     <td width="50%" valign="top"><img src="examples/reference2.png" width="400" alt="四人合影原图"></td>
+  </tr>
+  <tr>
+    <th colspan="2">漫画真人化</th>
+  </tr>
+  <tr>
+    <td width="50%" valign="top"><img src="examples/generated3.png" width="400" alt="漫画真人化生成图"></td>
+    <td width="50%" valign="top"><img src="examples/reference3.png" width="400" alt="黑白漫画原图"></td>
   </tr>
 </table>
 
