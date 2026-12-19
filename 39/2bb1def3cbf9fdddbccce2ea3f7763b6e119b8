@@ -1,0 +1,19 @@
+SKILL.md
+  s_e9bca9812b5ec8::t_273fd90ffc82d9 75-80
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "392bb1def3cbf9fdddbccce2ea3f7763b6e119b8",
+  "prompts": {},
+  "sessions": {
+    "s_e9bca9812b5ec8": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28e24-d678-7721-8ac6-5a82a63161b5",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "ke1on <2945360136@qq.com>"
+    }
+  }
+}
